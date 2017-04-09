@@ -1,0 +1,1 @@
+Welcome to Productive+, a team management and productivity tool. Here users can log into their google account, and immediately be connected their team. Users can create projects and tasks within those projects and delegate them to other members of the team.
